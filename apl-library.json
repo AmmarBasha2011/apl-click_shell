@@ -1,0 +1,20 @@
+{
+  "name": "click_shell",
+  "package": "click-shell",
+  "version": "1.0.0",
+  "title": "مكتبة click_shell — مكتبة click_shell للغة APL للغة APL",
+  "description": "مكتبة click_shell للغة APL. كلمات عربية للغة APL تلف حزمة click_shell.",
+  "entry": "click_shell_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "click-shell"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "click_shell"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-click_shell"
+}
